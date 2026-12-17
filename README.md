@@ -95,3 +95,7 @@ This project is developed for educational purposes and cybersecurity learning. U
 ## Author
 
 Developed as a cybersecurity learning project while exploring security monitoring, log analysis, and SOC Analyst workflows.
+
+## Screenshots
+
+![SENTINEL Dashboard](Screenshot.PNG)
