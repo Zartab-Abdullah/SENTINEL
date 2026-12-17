@@ -1,0 +1,27 @@
+
+Dec 17 10:01:12 server sshd[1024]: Failed password for admin from 192.168.1.10 port 52100 ssh2
+Dec 17 10:01:15 server sshd[1025]: Failed password for root from 192.168.1.10 port 52101 ssh2
+Dec 17 10:01:19 server sshd[1026]: Failed password for test from 192.168.1.10 port 52102 ssh2
+Dec 17 10:02:01 server sshd[1027]: Failed password for admin from 192.168.1.10 port 52103 ssh2
+Dec 17 10:02:08 server sshd[1028]: Failed password for root from 192.168.1.10 port 52104 ssh2
+Dec 17 10:02:15 server sshd[1029]: Failed password for administrator from 192.168.1.10 port 52105 ssh2
+
+Dec 17 10:03:12 server sshd[1030]: Failed password for user from 10.0.0.5 port 52106 ssh2
+Dec 17 10:04:12 server sshd[1031]: Accepted password for admin from 192.168.1.20 port 52107 ssh2
+Dec 17 10:05:12 server sshd[1032]: Failed password for guest from 10.0.0.5 port 52108 ssh2
+
+Dec 17 11:15:15 server sshd[1033]: Failed password for root from 172.16.0.8 port 52109 ssh2
+Dec 17 12:30:19 server sshd[1034]: Failed password for admin from 172.16.0.8 port 52110 ssh2
+Dec 17 13:45:01 server sshd[1035]: Failed password for test from 172.16.0.8 port 52111 ssh2
+
+Dec 17 14:50:08 server sshd[1036]: Failed password for invalid user hacker from 203.0.113.50 port 52112 ssh2
+Dec 17 14:50:12 server sshd[1037]: Failed password for invalid user attacker from 203.0.113.50 port 52113 ssh2
+Dec 17 14:50:18 server sshd[1038]: Failed password for invalid user admin123 from 203.0.113.50 port 52114 ssh2
+Dec 17 14:50:24 server sshd[1039]: Failed password for root from 203.0.113.50 port 52115 ssh2
+Dec 17 14:50:31 server sshd[1040]: Failed password for admin from 203.0.113.50 port 52116 ssh2
+Dec 17 14:50:38 server sshd[1041]: Failed password for user from 203.0.113.50 port 52117 ssh2
+Dec 17 14:51:02 server sshd[1042]: Accepted password for admin from 192.168.1.20 port 52118 ssh2
+
+Dec 17 15:55:15 server sshd[1043]: Failed password for guest from 10.0.0.5 port 52119 ssh2
+Dec 17 16:10:20 server sshd[1044]: Failed password for root from 198.51.100.25 port 52120 ssh2
+Dec 17 16:10:25 server sshd[1045]: Failed password for admin from 198.51.100.25 port 52121 ssh2

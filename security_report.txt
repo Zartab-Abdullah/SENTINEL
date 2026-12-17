@@ -1,0 +1,46 @@
+========== SENTINEL SECURITY REPORT ==========
+Log file: c:\Users\ZAC\Cybersecurity-Projects\Failed-Login-Detector\sample_logs.txt
+Detection threshold: 5
+Time window: 10 minutes
+
+Source IP: 192.168.1.10
+Total failed attempts: 6
+Peak attempts in window: 6
+First attempt: 2000-12-17 10:01:12
+Last attempt: 2000-12-17 10:02:15
+Targeted usernames: admin, administrator, root, test
+Status: SUSPICIOUS
+
+Source IP: 203.0.113.50
+Total failed attempts: 6
+Peak attempts in window: 6
+First attempt: 2000-12-17 14:50:08
+Last attempt: 2000-12-17 14:50:38
+Targeted usernames: admin, admin123, attacker, hacker, root, user
+Status: SUSPICIOUS
+
+Source IP: 10.0.0.5
+Total failed attempts: 3
+Peak attempts in window: 2
+First attempt: 2000-12-17 10:03:12
+Last attempt: 2000-12-17 15:55:15
+Targeted usernames: guest, user
+Status: NORMAL
+
+Source IP: 198.51.100.25
+Total failed attempts: 2
+Peak attempts in window: 2
+First attempt: 2000-12-17 16:10:20
+Last attempt: 2000-12-17 16:10:25
+Targeted usernames: admin, root
+Status: NORMAL
+
+Source IP: 172.16.0.8
+Total failed attempts: 3
+Peak attempts in window: 1
+First attempt: 2000-12-17 11:15:15
+Last attempt: 2000-12-17 13:45:01
+Targeted usernames: admin, root, test
+Status: NORMAL
+
+==============================================
